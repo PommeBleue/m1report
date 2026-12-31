@@ -1,0 +1,6 @@
+report/aux
+simulations/css
+simulations/plots
+simulations/plots.jl
+*.html
+.DS_Store
